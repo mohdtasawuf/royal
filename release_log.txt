@@ -1,0 +1,595 @@
+>adb logcat -v time | findstr /R "BOARD_INIT SAVE GAME_MUSIC MOVE RESULT Exception ERROR"
+02-16 18:08:53.034 E/AndroidRuntime(15560): java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String android.net.NetworkInfo.getTypeName()' on a null object reference
+02-28 00:50:01.133 E/AndroidRuntime(11708): java.lang.RuntimeException: Unable to get provider com.google.android.gms.ads.MobileAdsInitProvider: java.lang.IllegalStateException:
+02-28 00:50:01.133 E/AndroidRuntime(11708): Caused by: java.lang.IllegalStateException:
+02-28 03:56:00.209 E/chromium(31695): [ERROR:net/socket/ssl_client_socket_impl.cc:918] handshake failed; returned -1, SSL error code 1, net_error -101
+02-28 03:56:00.217 E/chromium(31695): [ERROR:net/socket/ssl_client_socket_impl.cc:918] handshake failed; returned -1, SSL error code 1, net_error -101
+02-28 03:56:13.650 E/jcdh    (31371): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 03:58:14.818 E/chromium(10002): [ERROR:gpu/command_buffer/service/shared_image/shared_image_manager.cc:252] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+02-28 04:07:39.797 E/bqjm    ( 2947): io.grpc.StatusException: UNAVAILABLE
+02-28 04:07:39.797 E/bqjm    ( 2947): Caused by: flca: Exception in BidirectionalStream: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:07:39.846 E/ehxh    ( 2947): java.util.NoSuchElementException: Work ID not found
+02-28 04:08:03.983 I/NearbyMediums(31371): java.lang.UnsupportedOperationException
+02-28 04:08:03.983 I/NearbyMediums(31371):      at android.os.Parcel.createExceptionOrNull(Parcel.java:3037)
+02-28 04:08:03.983 I/NearbyMediums(31371):      at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:08:03.983 I/NearbyMediums(31371):      at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:08:03.983 I/NearbyMediums(31371):      at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:08:03.983 I/NearbyMediums(31371): Caused by: android.os.RemoteException: Remote stack trace:
+02-28 04:08:03.994 I/NearbyMediums(31877): java.lang.UnsupportedOperationException
+02-28 04:08:03.994 I/NearbyMediums(31877):      at android.os.Parcel.createExceptionOrNull(Parcel.java:3037)
+02-28 04:08:03.994 I/NearbyMediums(31877):      at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:08:03.994 I/NearbyMediums(31877):      at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:08:03.994 I/NearbyMediums(31877):      at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:08:04.107 E/jcdh    (31371): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:08:04.108 E/jcdh    (31371): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:08:06.736 W/AppInitScheduler|Schedule(15395): java.lang.RuntimeException
+02-28 04:08:06.809 W/IgMetaConfig(15395): java.lang.RuntimeException: Could not obtain MC, call-site will receive default values
+02-28 04:08:06.811 W/IgMetaConfig(15395): java.lang.RuntimeException: Could not obtain MC, call-site will receive default values
+02-28 04:08:06.812 W/IgMetaConfig(15395): java.lang.RuntimeException: Could not obtain MC, call-site will receive default values
+02-28 04:08:06.827 W/IgMetaConfig(15395): java.lang.RuntimeException: Could not obtain MC, call-site will receive default values
+02-28 04:08:06.840 W/IgMetaConfig(15395): java.lang.RuntimeException: Could not obtain MC, call-site will receive default values
+02-28 04:08:06.862 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.863 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.863 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.863 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.863 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.863 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.864 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.865 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:06.865 E/QPLProvider(15395): java.lang.IllegalStateException: No QPL instance provided
+02-28 04:08:09.402 W/IgMetaConfig(15395): java.lang.RuntimeException: Could not obtain MC, call-site will receive default values
+02-28 04:08:10.862 W/QPLConfig(15882): java.io.FileNotFoundException: /data/user/0/com.facebook.stella/app_qpl/qpl_sampling_config_v2.null: open failed: ENOENT (No such file or directory)
+02-28 04:08:10.862 W/QPLConfig(15882): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+02-28 04:08:11.231 W/AppInitScheduler|Schedule(15882): Schedule 259:MwaExceptionHandlerInitializer, deps=null (1 pending tasks)
+02-28 04:08:11.232 W/AppInitScheduler|Schedule(15882):   Executing 259:MwaExceptionHandlerInitializer
+02-28 04:08:11.232 W/AppInitScheduler|Run(15882): Running MwaExceptionHandlerInitializer
+02-28 04:08:11.232 W/AppInitScheduler|Run(15882):   Finished MwaExceptionHandlerInitializer in 0ms
+02-28 04:08:13.122 W/FontLog (31371): java.lang.IllegalStateException: Cannot perform this operation because the connection pool has been closed.
+02-28 04:08:13.152 E/WristSecureContext(15395): android.content.pm.PackageManager$NameNotFoundException: com.facebook.wakizashi
+02-28 04:08:13.156 E/WristSecureContext(15395): android.content.pm.PackageManager$NameNotFoundException: com.facebook.katana
+02-28 04:08:13.766 E/FbnsAIDLClientManager(15395): Fbns AIDL request got RemoteException
+02-28 04:08:13.766 E/FbnsAIDLClientManager(15395): android.os.RemoteException: AIDLService is not bound
+02-28 04:08:13.846 E/FbnsAIDLClientManager(15395): Fbns AIDL request got RemoteException
+02-28 04:08:13.846 E/FbnsAIDLClientManager(15395): android.os.RemoteException: AIDLService is not bound
+02-28 04:08:13.859 E/FbnsAIDLClientManager(15395): Fbns AIDL request got RemoteException
+02-28 04:08:13.859 E/FbnsAIDLClientManager(15395): android.os.RemoteException: AIDLService is not bound
+02-28 04:08:19.784 E/Ads     (31419): java.util.concurrent.TimeoutException
+02-28 04:08:22.199 W/BackendServiceUtil(31371): Caused by: m1.kk: Exception in BidirectionalStream: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:08:22.206 E/LocationReportUplIntOp(31371): Caused by: m1.kk: Exception in BidirectionalStream: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:08:31.910 W/FA-SVC  (31419): Gms url request failed, app: com.fast.free.unblock.secure.vpn, GOOGLE_ANALYTICS, m1.ms: Exception in CronetUrlRequest: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:08:31.911 W/FA-SVC  (31419): Network upload failed. Will retry later. code, error: 0, m1.ms: Exception in CronetUrlRequest: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:08:37.752 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:08:47.994 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: folly::AsyncSocketException: AsyncSocketException: connect failed, type = Socket not open, errno = 103 (Software caused connection abort)
+02-28 04:08:48.114 E/QCNEJ/NativeHalConnector(12172): Failed to parse input for notifyDefaultNetworkChanged: java.lang.IllegalArgumentException: Unknown RatType:17
+02-28 04:08:48.120 W/FA-SVC  (31419): Gms url request failed, app: com.fast.free.unblock.secure.vpn, GOOGLE_ANALYTICS, m1.ms: Exception in CronetUrlRequest: net::ERR_NETWORK_CHANGED, ErrorCode=3, InternalErrorCode=-21, Retryable=true
+02-28 04:08:48.121 W/FA-SVC  (31419): Network upload failed. Will retry later. code, error: 0, m1.ms: Exception in CronetUrlRequest: net::ERR_NETWORK_CHANGED, ErrorCode=3, InternalErrorCode=-21, Retryable=true
+02-28 04:08:48.128 I/WM-WorkerWrapper(15882): androidx.work.impl.WorkerStoppedException
+02-28 04:08:51.054 E/QCNEJ/NativeHalConnector(12172): Failed to parse input for notifyDefaultNetworkChanged: java.lang.IllegalArgumentException: Unknown RatType:17
+02-28 04:08:54.619 E/FbnsAIDLClientManager(15395): Fbns AIDL request got RemoteException
+02-28 04:08:54.619 E/FbnsAIDLClientManager(15395): android.os.RemoteException: AIDLService is not bound
+02-28 04:08:57.444 E/FbnsAIDLClientManager(15395): Fbns AIDL request got RemoteException
+02-28 04:08:57.444 E/FbnsAIDLClientManager(15395): android.os.RemoteException: AIDLService is not bound
+02-28 04:09:11.723 W/RealClient-ConnectionManager(15882): Generic error while handling connection: com.facebook.wearable.companion.connectivity.lib.blemanager.exceptions.BLEDisabledException: Ble is disabled.
+02-28 04:09:25.116 E/UpdateMostRecentBuild(15882): com.facebook.graphql.error.GraphQLErrorException$TigonError: network error: TransientError domain: MNSSecureTCP code: 1 detail: SecureTCP connection establish timeout
+02-28 04:09:34.903 E/FbnsAIDLClientManager(15395): Fbns AIDL request got RemoteException
+02-28 04:09:34.903 E/FbnsAIDLClientManager(15395): android.os.RemoteException: AIDLService is not bound
+02-28 04:09:35.046 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:10:11.883 W/RealClient-ConnectionManager(15882): Generic error while handling connection: com.facebook.wearable.companion.connectivity.lib.blemanager.exceptions.BLEDisabledException: Ble is disabled.
+02-28 04:11:11.949 W/RealClient-ConnectionManager(15882): Generic error while handling connection: com.facebook.wearable.companion.connectivity.lib.blemanager.exceptions.BLEDisabledException: Ble is disabled.
+02-28 04:11:36.120 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:11:49.479 E/chromium(31695): [ERROR:net/socket/ssl_client_socket_impl.cc:918] handshake failed; returned -1, SSL error code 1, net_error -101
+02-28 04:11:51.174 W/FontLog (31371): java.lang.IllegalStateException: Cannot perform this operation because the connection pool has been closed.
+02-28 04:11:51.175 W/FontLog (31371): java.lang.IllegalStateException: Cannot perform this operation because the connection pool has been closed.
+02-28 04:12:09.800 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: folly::AsyncSocketException: AsyncSocketException: connect failed, type = Socket not open, errno = 103 (Software caused connection abort)
+02-28 04:12:09.925 E/QCNEJ/NativeHalConnector(12172): Failed to parse input for notifyDefaultNetworkChanged: java.lang.IllegalArgumentException: Unknown RatType:17
+02-28 04:12:12.019 W/RealClient-ConnectionManager(15882): Generic error while handling connection: com.facebook.wearable.companion.connectivity.lib.blemanager.exceptions.BLEDisabledException: Ble is disabled.
+02-28 04:12:16.280 E/FbnsAIDLClientManager(15395): Fbns AIDL request got RemoteException
+02-28 04:12:16.280 E/FbnsAIDLClientManager(15395): android.os.RemoteException: AIDLService is not bound
+02-28 04:12:24.191 E/RequestContextBuilder(14075): java.lang.SecurityException: No permission to access APN settings
+02-28 04:12:24.191 E/RequestContextBuilder(14075):      at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:12:24.191 E/RequestContextBuilder(14075):      at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:24.191 E/RequestContextBuilder(14075):      at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:24.191 E/RequestContextBuilder(14075):      at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:190)
+02-28 04:12:24.191 E/RequestContextBuilder(14075):      at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:142)
+02-28 04:12:34.261 W/MobStoreFlagStore(20272): java.util.concurrent.ExecutionException: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+02-28 04:12:34.261 W/MobStoreFlagStore(20272): Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+02-28 04:12:34.441 I/.lvoverseas:smp(20321): Exception in AnnotationFactory.createAnnotation
+02-28 04:12:34.676 W/AsyncOperation(31371): OperationException[Status{statusCode=Stale snapshot for com.google.android.apps.authenticator#com.google.android.apps.authenticator2(new configuration available), resolution=null}]
+02-28 04:12:35.130 W/YouTube (20272): ECatcher disabled: level: ERROR, category: ad, message: [DefaultAdSignalsRequester] Unexpected unplanned exception: AdvertisingIdClient cannot reconnect.
+02-28 04:12:35.130 W/YouTube (20272): java.lang.Exception
+02-28 04:12:35.607 I/lvoverseas:push(20562): Exception in AnnotationFactory.createAnnotation
+02-28 04:12:36.049 I/emon.lvoverseas(20591): Exception in AnnotationFactory.createAnnotation
+02-28 04:12:36.159 I/emon.lvoverseas(20591): Exception in AnnotationFactory.createAnnotation
+02-28 04:12:36.242 E/DocsApplication(20676): java.lang.IllegalStateException
+02-28 04:12:36.569 E/GoogleApiManager(20676): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:12:36.569 E/GoogleApiManager(20676):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:12:36.569 E/GoogleApiManager(20676):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:36.569 E/GoogleApiManager(20676):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:36.569 E/GoogleApiManager(20676):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:12:36.573 W/GoogleApiManager(20676): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:36.575 W/FlagRegistrar(20676): fzmd: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:36.575 W/FlagRegistrar(20676): Caused by: bdtm: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:36.679 E/chromium(20562): [0228/041236.679650:ERROR:android_webview/browser/variations/variations_seed_loader.cc:39] Seed missing signature.
+02-28 04:12:37.998 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.016 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.047 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.049 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.068 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.072 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.163 W/System.err(20591): java.lang.ClassNotFoundException: com.bytedance.bdturing.verify.IdentityService
+02-28 04:12:38.166 W/System.err(20591): Caused by: java.lang.ClassNotFoundException: com.bytedance.bdturing.verify.IdentityService
+02-28 04:12:38.178 W/System.err(20591): java.lang.ClassNotFoundException: com.ss.android.account.adapter.InternalAccountAdapter
+02-28 04:12:38.179 W/System.err(20591): Caused by: java.lang.ClassNotFoundException: com.ss.android.account.adapter.InternalAccountAdapter
+02-28 04:12:38.182 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.186 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.219 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.314 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.315 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.351 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:38.926 W/System.err(20591): java.lang.NullPointerException: Attempt to invoke virtual method 'android.os.Bundle android.content.ContentProviderClient.call(java.lang.String, java.lang.String, java.lang.String, android.os.Bundle)' on a null object reference
+02-28 04:12:39.030 E/lynx    (20591): No webassembly found in the host [ com.bytedance.vmsdk.wasm.RegisterWebAssembly, java.lang.ClassNotFoundException: com.bytedance.vmsdk.wasm.RegisterWebAssembly ]
+02-28 04:12:39.031 E/LynxTrailService(20591): experiment may not be initialized,failed to get experimentValue: java.lang.RuntimeException: ExperimentManager has not been init
+02-28 04:12:39.031 E/LynxTrailService(20591): experiment may not be initialized,failed to get experimentValue: java.lang.RuntimeException: ExperimentManager has not been init
+02-28 04:12:39.031 E/LynxTrailService(20591): experiment may not be initialized,failed to get experimentValue: java.lang.RuntimeException: ExperimentManager has not been init
+02-28 04:12:39.033 E/LynxDevtoolUtils(20591): LynxDevtoolUtils prepareMethod failed: java.lang.ClassNotFoundException: com.lynx.devtool.LynxDevtoolEnv
+02-28 04:12:39.033 E/LynxDevtoolUtils(20591): setDevtoolEnv failed: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Object java.lang.reflect.Method.invoke(java.lang.Object, java.lang.Object[])' on a null object reference
+02-28 04:12:39.163 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/Albert Sans_bold.ttf
+02-28 04:12:39.164 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/Albert Sans_bold.otf
+02-28 04:12:39.164 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/Albert Sans.ttf
+02-28 04:12:39.164 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/Albert Sans.otf
+02-28 04:12:39.164 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/SF Pro Text_bold.ttf
+02-28 04:12:39.168 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/SF Pro Text_bold.otf
+02-28 04:12:39.168 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/SF Pro Text.ttf
+02-28 04:12:39.168 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/SF Pro Text.otf
+02-28 04:12:39.168 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'Albert Sans'_bold.ttf
+02-28 04:12:39.168 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'Albert Sans'_bold.otf
+02-28 04:12:39.168 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'Albert Sans'.ttf
+02-28 04:12:39.169 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'Albert Sans'.otf
+02-28 04:12:39.169 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'SF Pro Text'_bold.ttf
+02-28 04:12:39.169 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'SF Pro Text'_bold.otf
+02-28 04:12:39.169 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'SF Pro Text'.ttf
+02-28 04:12:39.169 W/TypefaceCache(20591): Exception happens whe cacheTypefaceFromAssets with message Font asset not found font/'SF Pro Text'.otf
+02-28 04:12:39.624 W/System.err(20591): java.lang.IllegalArgumentException: Component class com.xiaomi.push.service.receivers.MIPushMessageHandler does not exist in com.lemon.lvoverseas
+02-28 04:12:39.625 W/System.err(20591):         at android.os.Parcel.createExceptionOrNull(Parcel.java:3029)
+02-28 04:12:39.625 W/System.err(20591):         at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:39.625 W/System.err(20591):         at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:39.625 W/System.err(20591):         at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:12:40.147 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:40.201 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.207 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.222 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.229 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.242 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.261 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.263 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.289 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.290 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.291 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.312 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.313 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.317 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.326 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:12:40.357 E/GoogleApiManager(20913): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:12:40.357 E/GoogleApiManager(20913):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:12:40.357 E/GoogleApiManager(20913):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:40.357 E/GoogleApiManager(20913):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:40.357 E/GoogleApiManager(20913):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:12:40.372 W/GoogleApiManager(20913): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:40.380 W/FlagRegistrar(20913): fzmd: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:40.380 W/FlagRegistrar(20913): Caused by: bdtm: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:41.109 W/MobStoreFlagStore(20272): java.util.concurrent.ExecutionException: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+02-28 04:12:41.109 W/MobStoreFlagStore(20272): Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+02-28 04:12:41.159 E/GoogleApiManager(21393): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:12:41.159 E/GoogleApiManager(21393):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:12:41.159 E/GoogleApiManager(21393):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:41.159 E/GoogleApiManager(21393):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:41.159 E/GoogleApiManager(21393):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:12:41.161 W/GoogleApiManager(21393): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:41.164 W/FlagRegistrar(21393): fzmd: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:41.164 W/FlagRegistrar(21393): Caused by: bdtm: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:41.383 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:42.422 W/System.err(20591): com.bytedance.frameworks.baselib.network.http.cronet.impl.CronetIOException: :0|Exception in CronetUrlRequest: net::ERR_TTNET_TRAFFIC_CONTROL_DROP, ip=:0, details={"has_upload":true,"is_pending":false,"load_flags":0,"load_state":3,"method":"POST","net_error":-555,"network_isolation_key":"null null","status":"FAILED","traffic_annotation":77012883,"traffic_path":"default","url":"https://vcs-sg.byteintl.com/vc/setting?app_name=vicut&app_version=12.9.0&channel=googleplay&sdk_version=2.3.0.i18n&version_code=12.9.0&lang=en&aid=3006&iid=7489566324932724535&device_id=7489564699136034310&ac=mobile&version_name=12.9.0&device_platform=android&os=android&ssmix=a&device_type=V2060&device_brand=vivo&language=en&os_api=33&os_version=13&openudid=3d3749e3f50aaa37&manifest_version_code=12900200&resolution=1080*2226&dpi=440&update_version_code=12900200&_rticket=1772232162381&carrier_region=IN&mcc_mnc=40490&region=IN&cdid=730904ce-451f-4508-b492-f07fea2578ae&effect_sdk_version=17.5.0&subdivision_id=1264418"}, attempts= , dns=-1, connect=-1, ssl=-1, send=-1, proxy=-1, wait=-1, receive=-1, total=-1, reused=0, cached=0, response_content_len=0, total_bytes=0, is_proxy=0, QuicStreamError=0, QuicCloseSource=0, H2ProtocolError=-1, RFC7540Error=-1, ErrorCode=11, InternalErrorCode=-555, Retryable=false, ErrorCode=11, InternalErrorCode=-555, Retryable=false
+02-28 04:12:43.546 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:43.600 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:44.003 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:45.035 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:45.097 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:45.843 I/okhttp.OkHttpClient(22007): <-- HTTP FAILED: java.io.IOException: java.util.concurrent.ExecutionException: m1.ms: Exception in CronetUrlRequest: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:12:45.845 W/GTR_LanguagesFactory(22007): rbm: java.io.IOException: java.util.concurrent.ExecutionException: m1.ms: Exception in CronetUrlRequest: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:12:45.845 W/GTR_LanguagesFactory(22007): Caused by: java.io.IOException: java.util.concurrent.ExecutionException: m1.ms: Exception in CronetUrlRequest: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:12:45.845 W/GTR_LanguagesFactory(22007): Caused by: java.util.concurrent.ExecutionException: m1.ms: Exception in CronetUrlRequest: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:12:45.845 W/GTR_LanguagesFactory(22007): Caused by: m1.ms: Exception in CronetUrlRequest: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:12:46.022 W/Authenticator(21393): android.accounts.AuthenticatorException
+02-28 04:12:46.662 E/GoogleApiManager(20676): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:12:46.662 E/GoogleApiManager(20676):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:12:46.662 E/GoogleApiManager(20676):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:46.662 E/GoogleApiManager(20676):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:46.662 E/GoogleApiManager(20676):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:12:46.663 W/GoogleApiManager(20676): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:46.695 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:46.869 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:46.890 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:46.895 W/FutureCallback(21393): Exception set on future for 'getFiles_177694147(FindByIdsRequest={"id": ["1MSqsFGht_8E_omqS4W8047BQCDtffebLEepaA0kUcFg"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)'. Cello error 8. Error. Failed task: getFiles_177694147(FindByIdsRequest={"id": ["1MSqsFGht_8E_omqS4W8047BQCDtffebLEepaA0kUcFg"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)
+02-28 04:12:46.949 W/Authenticator(21393): android.accounts.AuthenticatorException
+02-28 04:12:46.963 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.003 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.305 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:47.572 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.790 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.818 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.821 W/FutureCallback(21393): Exception set on future for 'getFiles_241414880(FindByIdsRequest={"id": ["1O5HOUDyiZq2czjmXOkZBD0drxS0VwRvI"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)'. Cello error 8. Error. Failed task: getFiles_241414880(FindByIdsRequest={"id": ["1O5HOUDyiZq2czjmXOkZBD0drxS0VwRvI"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)
+02-28 04:12:47.848 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.851 W/FutureCallback(21393): Exception set on future for 'getFiles_198499085(FindByIdsRequest={"id": ["15_RoOIZ5S6ae36-OTamQvJFhIsvMycOrmUaEDup9sRM"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)'. Cello error 8. Error. Failed task: getFiles_198499085(FindByIdsRequest={"id": ["15_RoOIZ5S6ae36-OTamQvJFhIsvMycOrmUaEDup9sRM"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)
+02-28 04:12:47.881 W/Authenticator(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.890 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:47.932 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:48.399 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:49.615 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:50.545 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:50.545 E/GoogleApiManager(20913): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:12:50.545 E/GoogleApiManager(20913):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:12:50.545 E/GoogleApiManager(20913):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:50.545 E/GoogleApiManager(20913):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:50.545 E/GoogleApiManager(20913):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:12:50.545 W/GoogleApiManager(20913): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:50.574 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:50.578 W/FutureCallback(21393): Exception set on future for 'getFiles_165987052(FindByIdsRequest={"id": ["1ArQ0fps1GLStxgR1Uk8seMeX0Zzc-WBvPLvy5vdFAYs"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)'. Cello error 8. Error. Failed task: getFiles_165987052(FindByIdsRequest={"id": ["1ArQ0fps1GLStxgR1Uk8seMeX0Zzc-WBvPLvy5vdFAYs"],"requestDescriptor": {"reason": 1414}},fetchedCloud=true)
+02-28 04:12:50.682 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:50.798 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:12:51.592 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:51.623 E/GoogleApiManager(21393): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:12:51.623 E/GoogleApiManager(21393):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:12:51.623 E/GoogleApiManager(21393):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:12:51.623 E/GoogleApiManager(21393):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:12:51.623 E/GoogleApiManager(21393):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:12:51.623 W/GoogleApiManager(21393): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:12:52.241 W/System.err(20591): java.net.MalformedURLException: no protocol:
+02-28 04:12:55.549 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:57.710 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:57.758 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:58.297 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:12:59.914 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:13:00.429 E/[MediaLibraryStore](22452): com.google.android.apps.googletv.app.data.store.impl.MediaLibraryStoreImpl.syncLibraryConfig:925 StatusException encountered while trying to fetch media library config.
+02-28 04:13:00.429 E/[MediaLibraryStore](22452): Caused by: m1.kk: Exception in BidirectionalStream: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:13:01.642 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:01.799 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:02.069 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:13:02.990 E/AdservicesUtils(16282): java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Unable to find the service
+02-28 04:13:02.990 E/AdservicesUtils(16282): Caused by: java.lang.IllegalStateException: Unable to find the service
+02-28 04:13:03.542 W/AsyncOperation(16282): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:13:03.560 W/AsyncOperation(16282): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:13:05.821 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:13:06.008 E/[MediaLibraryStore](22452): com.google.android.apps.googletv.app.data.store.impl.MediaLibraryStoreImpl.sync:855 StatusException encountered while trying to fetch media library item ids.
+02-28 04:13:06.008 E/[MediaLibraryStore](22452): Caused by: m1.kk: Exception in BidirectionalStream: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:13:06.789 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:06.859 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:07.059 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:07.111 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:07.829 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:07.882 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:08.779 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:08.831 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:09.528 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:09.596 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:09.604 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:09.606 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:09.694 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:09.703 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:10.019 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:13:11.433 W/AsyncOperation(31419): OperationException[Status{statusCode=Passphrase required., resolution=PendingIntent{3cb5039: android.os.BinderProxy@518b67e}}]
+02-28 04:13:12.086 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:12.093 W/RealClient-ConnectionManager(15882): Generic error while handling connection: com.facebook.wearable.companion.connectivity.lib.blemanager.exceptions.BLEDisabledException: Ble is disabled.
+02-28 04:13:12.156 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:12.831 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:12.895 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:13.851 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:13.902 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:13.957 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:13:16.370 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:16.579 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:16.886 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:13:17.623 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:17.681 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:17.802 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:13:18.359 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:18.410 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:19.018 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:19.077 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:13:19.792 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:13:20.300 W/PeoplePU(22925): Exceptions when checking package
+02-28 04:13:20.300 W/PeoplePU(22925): android.content.pm.PackageManager$NameNotFoundException: com.google.android.syncadapters.contacts
+02-28 04:13:20.750 W/PeoplePU(31419): Exceptions when checking package
+02-28 04:13:20.750 W/PeoplePU(31419): android.content.pm.PackageManager$NameNotFoundException: com.google.android.syncadapters.contacts
+02-28 04:13:25.847 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:13:27.126 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:13:30.700 E/GoogleApiManager(19827): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:13:30.700 E/GoogleApiManager(19827):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:13:30.700 E/GoogleApiManager(19827):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:13:30.700 E/GoogleApiManager(19827):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:13:30.700 E/GoogleApiManager(19827):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:13:30.701 W/GoogleApiManager(19827): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:13:30.702 W/FlagRegistrar(19827): fzmd: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:13:30.702 W/FlagRegistrar(19827): Caused by: bdtm: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:13:38.250 W/System.err(20591): java.lang.ClassNotFoundException: com.bytedance.sdk.account.adapter.bpea.AccountSdkBpeaAdapter
+02-28 04:13:38.258 W/System.err(20591): Caused by: java.lang.ClassNotFoundException: com.bytedance.sdk.account.adapter.bpea.AccountSdkBpeaAdapter
+02-28 04:13:38.265 W/System.err(20591): java.lang.ClassNotFoundException: com.bytedance.sdk.account.adapter.bpea.AccountSdkBpeaAdapter
+02-28 04:13:38.266 W/System.err(20591): Caused by: java.lang.ClassNotFoundException: com.bytedance.sdk.account.adapter.bpea.AccountSdkBpeaAdapter
+02-28 04:13:38.275 W/System.err(20591): java.lang.ClassNotFoundException: com.bytedance.sdk.account.adapter.bpea.AccountSdkBpeaAdapter
+02-28 04:13:38.277 W/System.err(20591): Caused by: java.lang.ClassNotFoundException: com.bytedance.sdk.account.adapter.bpea.AccountSdkBpeaAdapter
+02-28 04:13:40.719 E/GoogleApiManager(19827): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:13:40.719 E/GoogleApiManager(19827):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:13:40.719 E/GoogleApiManager(19827):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:13:40.719 E/GoogleApiManager(19827):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:13:40.719 E/GoogleApiManager(19827):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:13:40.719 W/GoogleApiManager(19827): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:13:46.918 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:13:47.821 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:13:49.799 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:16.734 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:16.897 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:17.603 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:17.805 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:19.544 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:19.797 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:22.178 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:14:46.909 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:47.815 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:14:49.821 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:13.875 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:16.931 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:17.827 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:19.830 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:26.900 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:15:39.795 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:39.823 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:40.449 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:41.488 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:43.548 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:43.597 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:44.136 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:45.182 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:46.760 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:46.911 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:47.231 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:15:47.635 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:47.832 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:49.566 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:49.825 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:15:55.273 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:16:16.924 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:16:17.843 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:16:19.842 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:16:24.111 W/EarlyExceptionHandler(29126): Early UncaughtException handler initialized
+02-28 04:16:46.932 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:16:47.855 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:16:49.840 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:16.798 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:16.940 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:17.664 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:17.877 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:19.586 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:19.848 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:27.970 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:17:40.212 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:17:46.983 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:47.880 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:49.861 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:17:50.634 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:17:56.018 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:17:57.705 E/PlayCommon(22452): [1935] vbz.f: Failed to connect to server for server timestamp: java.net.UnknownHostException: Unable to resolve host "play.googleapis.com": No address associated with hostname
+02-28 04:17:57.714 E/PlayCommon(22452): [1936] vbz.f: Failed to connect to server for server timestamp: java.net.UnknownHostException: Unable to resolve host "play.googleapis.com": No address associated with hostname
+02-28 04:18:10.358 W/System.err(20591): java.lang.IllegalArgumentException: Invalid status code: 0
+02-28 04:18:16.971 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:18:17.878 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:18:19.887 W/HttpCallTransport(21393): android.accounts.AuthenticatorException
+02-28 04:19:29.033 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:21:30.112 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:22:57.832 E/PlayCommon(22452): [1936] vbz.f: Failed to connect to server for server timestamp: java.net.UnknownHostException: Unable to resolve host "play.googleapis.com": No address associated with hostname
+02-28 04:22:57.834 E/PlayCommon(22452): [1935] vbz.f: Failed to connect to server for server timestamp: java.net.UnknownHostException: Unable to resolve host "play.googleapis.com": No address associated with hostname
+02-28 04:23:31.191 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:25:32.266 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:26:31.418 E/DCU_ContactsLogService(31419): java.util.concurrent.ExecutionException: fvek: sync policy is not enabled
+02-28 04:26:31.991 E/jcdh    (31371): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:40.291 W/Pay     (31419): MdocRpConfigOperation: mso refresh failed with reason STORAGE_ERROR [CONTEXT service_id=198 ]
+02-28 04:26:40.292 W/Pay     (31419): MdocRpConfigOperation: mso refresh failed with reason STORAGE_ERROR [CONTEXT service_id=198 ]
+02-28 04:26:40.300 W/Pay     (31419): MdocRpConfigOperation: mso refresh failed with reason STORAGE_ERROR [CONTEXT service_id=198 ]
+02-28 04:26:40.312 W/Pay     (31419): MdocRpConfigOperation: mso refresh failed with reason STORAGE_ERROR [CONTEXT service_id=198 ]
+02-28 04:26:40.329 W/Pay     (31419): MdocRpConfigOperation: mso refresh failed with reason STORAGE_ERROR [CONTEXT service_id=198 ]
+02-28 04:26:45.378 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:45.378 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:45.378 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:45.379 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:46.014 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:26:46.078 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:26:49.127 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:26:49.179 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:26:56.258 E/FirstPartyBroadcaster(31419): java.lang.SecurityException: GoogleCertificatesRslt: callingPackage not found (go/gsrlt)
+02-28 04:26:56.258 E/FirstPartyBroadcaster(31419): Caused by: android.content.pm.PackageManager$NameNotFoundException
+02-28 04:26:58.405 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:58.406 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:58.406 E/jcdh    (31419): java.lang.RuntimeException: ManagedChannel allocation site
+02-28 04:26:58.502 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:26:58.585 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:27:01.655 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:27:01.734 W/Conscrypt(31419): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:27:33.350 E/msys    (15395): E[N MQTT]onConnectError(562)=>Connect Error: proxygen::DNSResolver::Exception: getaddrinfo failure: No address associated with hostname
+02-28 04:27:57.866 E/PlayCommon(22452): [1935] vbz.f: Failed to connect to server for server timestamp: java.net.UnknownHostException: Unable to resolve host "play.googleapis.com": No address associated with hostname
+02-28 04:27:57.899 E/PlayCommon(22452): [1936] vbz.f: Failed to connect to server for server timestamp: java.net.UnknownHostException: Unable to resolve host "play.googleapis.com": No address associated with hostname
+02-28 04:29:12.111 E/[MediaLibraryStore](22452): com.google.android.apps.googletv.app.data.store.impl.MediaLibraryStoreImpl.syncLibraryConfig:925 StatusException encountered while trying to fetch media library config.
+02-28 04:29:12.111 E/[MediaLibraryStore](22452): Caused by: m1.kk: Exception in BidirectionalStream: net::ERR_NAME_NOT_RESOLVED, ErrorCode=1, InternalErrorCode=-105, Retryable=false
+02-28 04:29:15.165 W/fhjp    (18390): java.lang.NoSuchMethodException: eprf.getScopes []
+02-28 04:34:17.433 W/AsyncOperation(16282): OperationException[Status{statusCode=No config packages for log source, or config package not registered, resolution=null}]
+02-28 04:34:19.179 E/GoogleApiManager( 2428): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:34:19.179 E/GoogleApiManager( 2428):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:34:19.179 E/GoogleApiManager( 2428):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:34:19.179 E/GoogleApiManager( 2428):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:34:19.179 E/GoogleApiManager( 2428):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:34:19.180 W/GoogleApiManager( 2428): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:19.182 W/FlagRegistrar( 2428): fzmd: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:19.182 W/FlagRegistrar( 2428): Caused by: bdtm: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:22.931 E/GoogleApiManager( 3216): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:34:22.931 E/GoogleApiManager( 3216):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:34:22.931 E/GoogleApiManager( 3216):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:34:22.931 E/GoogleApiManager( 3216):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:34:22.931 E/GoogleApiManager( 3216):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:34:22.943 W/GoogleApiManager( 3216): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:22.945 W/FlagRegistrar( 3216): fzmd: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:22.945 W/FlagRegistrar( 3216): Caused by: bdtm: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:23.477 E/chromium( 3216): [0228/043423.476882:ERROR:components/cronet/cronet_context.cc:170] Invalid QUIC hint host: playgateway-pa.googleapis.com:443
+02-28 04:34:24.496 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.wellbeing. Process: com.google.android.apps.wellbeing|39422536. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.496 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.wellbeing. Process: com.google.android.apps.wellbeing|2488189. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.497 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.wellbeing. Process: com.google.android.apps.wellbeing|163794155. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.497 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.keep. Process: com.google.android.keep|242712335. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.498 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.keep. Process: com.google.android.keep|103930780. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.498 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.keep. Process: com.google.android.keep|11992363. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.499 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.keep. Process: com.google.android.keep|156177800. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.500 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.tasks. Process: com.google.android.apps.tasks|23057402. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.503 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.tasks. Process: com.google.android.apps.tasks|31616008. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.504 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.tasks. Process: com.google.android.apps.tasks|227146547. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.504 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.tasks. Process: com.google.android.apps.tasks|71217993. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.505 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.restore. Process: com.google.android.apps.restore|255963921. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.506 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.restore. Process: com.google.android.apps.restore|188103429. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.507 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.restore. Process: com.google.android.apps.restore|38062620. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.507 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.restore. Process: com.google.android.apps.restore|229082748. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.508 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.restore. Process: com.google.android.apps.restore|262113647. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.508 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.photos. Process: com.google.android.apps.photos|57461813. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.509 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.photos. Process: com.google.android.apps.photos|141620376. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.510 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.nbu.paisa.user. Process: com.google.android.apps.nbu.paisa.user|257232678. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.511 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.nbu.paisa.user. Process: com.google.android.apps.nbu.paisa.user|169337603. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.512 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.nbu.paisa.user. Process: com.google.android.apps.nbu.paisa.user|182987028. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.512 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.maps. Process: com.google.android.apps.maps|182802462. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.513 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.maps. Process: com.google.android.apps.maps|121606969. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.513 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.maps. Process: com.google.android.apps.maps|2800683. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.514 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.maps. Process: com.google.android.apps.maps|101982373. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.515 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.maps. Process: com.google.android.apps.maps|153201675. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.515 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:googleapp|61774966. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.516 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:search|211126043. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.517 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:googleapp|96443819. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.517 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:googleapp|175307267. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.524 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:search|174060252. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.524 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:googleapp|185603068. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.525 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:search|154584639. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.525 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.googlequicksearchbox. Process: com.google.android.googlequicksearchbox:googleapp|73975895. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.526 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.ar.lens. Process: com.google.ar.lens|248892753. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.527 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|256945445. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.527 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|159423405. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.528 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|231555031. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.528 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|163131130. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.529 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|80368335. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.529 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|266027206. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.530 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|212251615. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.530 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|29008722. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.530 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|79430259. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.531 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.play.games. Process: com.google.android.play.games|3283863. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.531 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.translate. Process: com.google.android.apps.translate|55815361. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.532 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.translate. Process: com.google.android.apps.translate|41145737. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.532 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.translate. Process: com.google.android.apps.translate|2887148. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.533 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.docs. Process: com.google.android.apps.docs.editors.docs|75958970. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.534 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.docs. Process: com.google.android.apps.docs.editors.docs|165049671. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.535 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.docs. Process: com.google.android.apps.docs.editors.docs|53564769. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.536 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.docs. Process: com.google.android.apps.docs.editors.docs|66437492. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.536 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.nbu.files. Process: com.google.android.apps.nbu.files|256961305. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.537 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.nbu.files. Process: com.google.android.apps.nbu.files|156573190. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.537 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.nbu.files. Process: com.google.android.apps.nbu.files|66191585. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.538 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs. Process: com.google.android.apps.docs|78676398. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.539 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs. Process: com.google.android.apps.docs|20867919. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.541 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.youtube. Process: com.google.android.youtube|77814465. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.541 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.youtube. Process: com.google.android.youtube|60965874. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.542 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.youtube. Process: com.google.android.youtube|103525789. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.542 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.youtube. Process: com.google.android.youtube|226907408. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.543 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.youtube. Process: com.google.android.youtube|90453096. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.544 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|16669074. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.544 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.learning|199850197. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.545 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.unstable|22605197. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.545 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|247757142. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.584 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|20401738. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.584 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.ui|106038967. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.585 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|120826746. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.586 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.unstable|10548421. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.587 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|75721682. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.587 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|109531857. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.588 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|84432100. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.588 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|163648876. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.590 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|229611226. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.591 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.learning|180838588. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.591 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.learning|164627598. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.591 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|94232145. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.592 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.unstable|148997843. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.606 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms|226066061. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.606 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gms. Process: com.google.android.gms.learning|186940638. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.607 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.videos. Process: com.google.android.videos|240258545. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.608 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.sheets. Process: com.google.android.apps.docs.editors.sheets|90669280. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.608 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.sheets. Process: com.google.android.apps.docs.editors.sheets|225457938. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.609 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.sheets. Process: com.google.android.apps.docs.editors.sheets|7588620. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.610 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.sheets. Process: com.google.android.apps.docs.editors.sheets|144731499. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.610 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.docs.editors.sheets. Process: com.google.android.apps.docs.editors.sheets|13079283. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.611 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gm. Process: com.google.android.gm|103598239. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.612 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gm. Process: com.google.android.gm|248958057. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.612 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.gm. Process: com.google.android.gm|99825390. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.616 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.magazines. Process: com.google.android.apps.magazines|51491722. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.617 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.magazines. Process: com.google.android.apps.magazines|115050331. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.617 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.apps.magazines. Process: com.google.android.apps.magazines|217917941. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.619 W/FlagUpdateListenerRegis(31371): Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.calendar. Process: com.google.android.calendar|260407284. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+02-28 04:34:24.686 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.688 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.693 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.694 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.696 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.696 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.708 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.710 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.713 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.719 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.719 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:24.732 W/AsyncOperation(31371): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:25.795 E/GoogleApiManager( 4036): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:34:25.795 E/GoogleApiManager( 4036):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:34:25.795 E/GoogleApiManager( 4036):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:34:25.795 E/GoogleApiManager( 4036):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:34:25.795 E/GoogleApiManager( 4036):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:34:25.795 W/GoogleApiManager( 4036): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:25.797 W/FlagRegistrar( 4036): fzmd: 17: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:25.797 W/FlagRegistrar( 4036): Caused by: bdtm: 17: API: Phenotype.API is not available on this device. Connection failed with: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:26.961 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:26.962 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:26.964 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:26.970 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:26.971 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:26.974 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:26.998 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.016 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.019 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.020 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.023 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.025 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.031 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.036 W/AsyncOperation( 4395): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+02-28 04:34:27.603 I/NullBinder( 4395): NullBinder for com.android.location.service.GeofenceProvider triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+02-28 04:34:29.084 W/Conscrypt( 4395): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:34:29.154 E/GoogleApiManager( 2428): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:34:29.154 E/GoogleApiManager( 2428):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:34:29.154 E/GoogleApiManager( 2428):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:34:29.154 E/GoogleApiManager( 2428):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:34:29.154 E/GoogleApiManager( 2428):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:34:29.154 W/GoogleApiManager( 2428): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:29.204 W/Conscrypt( 4395): Could not set socket write timeout: java.net.SocketException: Socket closed
+02-28 04:34:30.198 W/jbqn    ( 4395): java.lang.NoSuchMethodException: gpiy.getScopes []
+02-28 04:34:33.037 E/GoogleApiManager( 3216): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:34:33.037 E/GoogleApiManager( 3216):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:34:33.037 E/GoogleApiManager( 3216):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:34:33.037 E/GoogleApiManager( 3216):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:34:33.037 E/GoogleApiManager( 3216):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:34:33.038 W/GoogleApiManager( 3216): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+02-28 04:34:35.826 E/GoogleApiManager( 4036): java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+02-28 04:34:35.826 E/GoogleApiManager( 4036):   at android.os.Parcel.createExceptionOrNull(Parcel.java:3025)
+02-28 04:34:35.826 E/GoogleApiManager( 4036):   at android.os.Parcel.createException(Parcel.java:3009)
+02-28 04:34:35.826 E/GoogleApiManager( 4036):   at android.os.Parcel.readException(Parcel.java:2992)
+02-28 04:34:35.826 E/GoogleApiManager( 4036):   at android.os.Parcel.readException(Parcel.java:2934)
+02-28 04:34:35.827 W/GoogleApiManager( 4036): Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=DEVELOPER_ERROR, resolution=null, message=null, clientMethodKey=null}
+^C
+D:\Gameforge\antigravity-chess-variant\flutter_app>
+
+D:\Gameforge\antigravity-chess-variant\flutter_app>adb logcat -v time | findstr /R "BOARD_INIT SAVE GAME_MUSIC MOVE RESULT Exception ERROR"
+
+D:\Gameforge\antigravity-chess-variant\flutter_app>adb logcat -v time | findstr /R "BOARD_INIT SAVE GAME_MUSIC MOVE RESULT Exception ERROR" > release_log.txt
+^C^C

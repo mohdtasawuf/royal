@@ -4,18 +4,32 @@ import 'package:flame/events.dart';
 
 import 'board_visuals.dart';
 import 'package:flutter_app/game_view.dart';
+import 'package:flutter_app/services/theme_controller.dart';
 
 class BoardComponent extends PositionComponent with TapCallbacks {
   static const double tileSize = 50.0; // Scalable?
 
   BoardComponent() {
     size = Vector2(tileSize * 8, tileSize * 8);
+    
+    // Listen to theme changes and trigger repaint
+    ThemeController().addListener(_onThemeChanged);
+  }
+  
+  void _onThemeChanged() {
+    // Force a repaint when theme changes
   }
 
   @override
   void render(Canvas canvas) {
-    final painter = BoardPainter(theme: BoardTheme.marble);
+    final painter = BoardPainter(theme: ThemeController().currentTheme);
     painter.paint(canvas, size.toSize());
+  }
+  
+  @override
+  void onRemove() {
+    ThemeController().removeListener(_onThemeChanged);
+    super.onRemove();
   }
 
   Vector2 getTileCenter(int x, int y) {

@@ -1,23 +1,59 @@
-
 import 'package:flutter/material.dart';
 import 'package:game_core/game_core.dart';
+import 'package:flutter_app/services/theme_controller.dart';
 
 class PiecePainter extends CustomPainter {
   final Piece piece;
   final double size;
+  final PieceStyle style;
 
-  PiecePainter({required this.piece, required this.size});
+  PiecePainter({
+    required this.piece, 
+    required this.size,
+    this.style = PieceStyle.standard,
+  });
 
   @override
   void paint(Canvas canvas, Size canvasSize) {
+    if (style == PieceStyle.neon) {
+      _paintNeon(canvas);
+      return;
+    }
+
     final paint = Paint()
       ..style = PaintingStyle.fill
       ..isAntiAlias = true;
 
-    // Colors
+    // Colors based on Style
     final isWhite = piece.owner == 'white';
-    final primary = isWhite ? const Color(0xFFEEEED2) : const Color(0xFF333333);
-    final secondary = isWhite ? const Color(0xFF333333) : const Color(0xFFEEEED2);
+    Color primary, secondary;
+    
+    switch (style) {
+      case PieceStyle.wooden:
+        primary = isWhite ? const Color(0xFFD9B382) : const Color(0xFF6E4426);
+        secondary = isWhite ? const Color(0xFF6F4526) : const Color(0xFFE2C39B);
+        break;
+      case PieceStyle.modern:
+        primary = isWhite ? const Color(0xFFF3F4F6) : const Color(0xFF111827);
+        secondary = isWhite ? const Color(0xFF111827) : const Color(0xFFE5E7EB);
+        break;
+      case PieceStyle.glass:
+        primary = isWhite ? const Color(0xFFCFFAFE) : const Color(0xFF164E63);
+        secondary = isWhite ? const Color(0xFF0F172A) : const Color(0xFFE0FBFF);
+        break;
+      case PieceStyle.icy:
+        primary = isWhite ? const Color(0xFFE0F7FA) : const Color(0xFF0277BD);
+        secondary = isWhite ? const Color(0xFF4FC3F7) : const Color(0xFFE1F5FE);
+        break;
+      case PieceStyle.royal:
+        primary = isWhite ? const Color(0xFFFFD700) : const Color(0xFF2C1E14);
+        secondary = isWhite ? const Color(0xFFFFF8E1) : const Color(0xFFFFD700);
+        break;
+      default:
+        primary = isWhite ? const Color(0xFFEEEED2) : const Color(0xFF333333);
+        secondary = isWhite ? const Color(0xFF333333) : const Color(0xFFEEEED2);
+    }
+
     final shadow = Colors.black.withAlpha(100);
 
     // Scale context
@@ -40,9 +76,7 @@ class PiecePainter extends CustomPainter {
       ..shader = LinearGradient(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
-        colors: isWhite
-            ? [const Color(0xFFFFFFF0), const Color(0xFFD4D4C8)]
-            : [const Color(0xFF4A4A4A), const Color(0xFF1A1A1A)],
+        colors: _getGradientColors(style, isWhite),
       ).createShader(const Rect.fromLTWH(0, 0, 100, 100))
       ..style = PaintingStyle.fill
       ..isAntiAlias = true;
@@ -66,27 +100,7 @@ class PiecePainter extends CustomPainter {
       ..isAntiAlias = true;
 
     final path = Path();
-
-    switch (piece.type) {
-      case 'pawn':
-        _drawPawn(path);
-        break;
-      case 'rook':
-        _drawRook(path);
-        break;
-      case 'knight':
-        _drawKnight(path);
-        break;
-      case 'bishop':
-        _drawBishop(path);
-        break;
-      case 'queen':
-        _drawQueen(path);
-        break;
-      case 'king':
-        _drawKing(path);
-        break;
-    }
+    _buildPiecePath(path);
 
     // Draw piece with gradient
     canvas.drawPath(path, gradientPaint);
@@ -191,27 +205,33 @@ class PiecePainter extends CustomPainter {
   }
 
   void _drawRoyalKing(Path path) {
-    // Royal king with cross crown  
-    path.moveTo(30, 85);
-    path.lineTo(70, 85);
-    path.lineTo(65, 75);
-    path.lineTo(65, 40);
-    path.lineTo(60, 35);
-    path.lineTo(60, 25);
-    // Crown
-    path.lineTo(55, 25);
-    path.lineTo(55, 15);
-    path.lineTo(52, 15);
-    path.lineTo(52, 10);
-    path.lineTo(48, 10);
-    path.lineTo(48, 15);
-    path.lineTo(45, 15);
-    path.lineTo(45, 25);
-    path.lineTo(40, 25);
-    path.lineTo(40, 35);
-    path.lineTo(35, 40);
-    path.lineTo(35, 75);
-    path.lineTo(30, 85);
+    // Three sharp crown spikes, tapering column, round base.
+    path.moveTo(26, 84);
+    path.quadraticBezierTo(30, 76, 34, 72);
+    path.lineTo(66, 72);
+    path.quadraticBezierTo(70, 76, 74, 84);
+    path.lineTo(26, 84);
+
+    path.moveTo(36, 72);
+    path.quadraticBezierTo(39, 58, 41, 42);
+    path.quadraticBezierTo(43, 28, 46, 22);
+    path.lineTo(38, 22);
+    path.lineTo(44, 10);
+    path.lineTo(50, 24);
+    path.lineTo(56, 10);
+    path.lineTo(62, 22);
+    path.lineTo(54, 22);
+    path.quadraticBezierTo(57, 28, 59, 42);
+    path.quadraticBezierTo(61, 58, 64, 72);
+    path.lineTo(36, 72);
+
+    path.moveTo(43, 22);
+    path.lineTo(50, 4);
+    path.lineTo(57, 22);
+
+    path.moveTo(32, 88);
+    path.quadraticBezierTo(50, 76, 68, 88);
+    path.quadraticBezierTo(50, 96, 32, 88);
   }
 
   void _drawKing(Path path) {
@@ -256,8 +276,80 @@ class PiecePainter extends CustomPainter {
     }
   }
 
+  List<Color> _getGradientColors(PieceStyle style, bool isWhite) {
+    switch (style) {
+      case PieceStyle.wooden:
+        return isWhite
+            ? [const Color(0xFFE7C79B), const Color(0xFFBF8A57)]
+            : [const Color(0xFF87542C), const Color(0xFF4A2C16)];
+      case PieceStyle.modern:
+        return isWhite
+            ? [const Color(0xFFFFFFFF), const Color(0xFFD1D5DB)]
+            : [const Color(0xFF374151), const Color(0xFF030712)];
+      case PieceStyle.glass:
+        return isWhite
+            ? [const Color(0xFFF0FDFF), const Color(0xFF99F6E4)]
+            : [const Color(0xFF155E75), const Color(0xFF082F49)];
+      case PieceStyle.icy:
+        return isWhite
+            ? [const Color(0xFFE0F7FA), const Color(0xFFB3E5FC)]
+            : [const Color(0xFF0277BD), const Color(0xFF01579B)];
+      case PieceStyle.royal:
+        return isWhite
+            ? [const Color(0xFFFFD700), const Color(0xFFFFC107)]
+            : [const Color(0xFF8B4513), const Color(0xFF5D4037)];
+      case PieceStyle.standard:
+      default:
+        return isWhite
+            ? [const Color(0xFFFFFFF0), const Color(0xFFD4D4C8)]
+            : [const Color(0xFF4A4A4A), const Color(0xFF1A1A1A)];
+    }
+  }
+
+  void _paintNeon(Canvas canvas) {
+    // Neon style: Stroke only with glow
+    final isWhite = piece.owner == 'white';
+    final neonColor = isWhite ? Colors.cyanAccent : Colors.pinkAccent;
+
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..color = neonColor
+      ..strokeWidth = 3
+      ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 8); // Glow
+
+    final path = Path();
+    _buildPiecePath(path);
+
+    // Draw Glow
+    canvas.save();
+    canvas.scale(size / 100.0, size / 100.0);
+    canvas.drawPath(path, paint);
+    
+    // Draw Core
+    paint
+      ..maskFilter = null
+      ..strokeWidth = 2
+      ..color = Colors.white;
+    canvas.drawPath(path, paint);
+    
+    canvas.restore();
+  }
+
+  void _buildPiecePath(Path path) {
+    switch (piece.type) {
+      case 'pawn': _drawPawn(path); break;
+      case 'rook': _drawRook(path); break;
+      case 'knight': _drawKnight(path); break;
+      case 'bishop': _drawBishop(path); break;
+      case 'queen': _drawQueen(path); break;
+      case 'king': _drawKing(path); break;
+    }
+  }
+
   @override
   bool shouldRepaint(covariant PiecePainter oldDelegate) {
-    return oldDelegate.piece.type != piece.type || oldDelegate.piece.owner != piece.owner;
+    return oldDelegate.piece.type != piece.type || 
+           oldDelegate.piece.owner != piece.owner ||
+           oldDelegate.style != style;
   }
 }

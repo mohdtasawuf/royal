@@ -1,6 +1,8 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_app/services/audio_manager.dart';
+import 'package:flutter_app/services/theme_controller.dart';
+import 'package:flutter_app/components/board_visuals.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -66,6 +68,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
             const SizedBox(height: 12),
             _buildThemeSelector(),
+            const SizedBox(height: 24),
+            _buildPieceStyleSelector(),
             const SizedBox(height: 40),
             const Center(
               child: Text(
@@ -91,7 +95,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const Text(
-            'Board Theme',
+            'Game Theme',
             style: TextStyle(
               color: Colors.white,
               fontSize: 18,
@@ -99,23 +103,174 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
           ),
           const SizedBox(height: 16),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-            children: [
-              _buildThemeOption('Standard', Colors.orange[200]!, Colors.brown[400]!),
-              _buildThemeOption('Wood', const Color(0xFFF0D9B5), const Color(0xFFB58863)),
-              _buildThemeOption('Marble', Colors.grey[300]!, Colors.grey[700]!),
-            ],
+          SizedBox(
+            height: 110,
+            child: ListView(
+              scrollDirection: Axis.horizontal,
+              children: [
+                _buildThemeOption(GameTheme.standard),
+                const SizedBox(width: 12),
+                _buildThemeOption(GameTheme.royal),
+                const SizedBox(width: 12),
+                _buildThemeOption(GameTheme.neon),
+                const SizedBox(width: 12),
+                _buildThemeOption(GameTheme.icy),
+              ],
+            ),
           ),
         ],
       ),
     );
   }
 
-  Widget _buildThemeOption(String name, Color light, Color dark) {
+  Widget _buildPieceStyleSelector() {
+    return Container(
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        color: Colors.black45,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: Colors.white12),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text(
+            'Chess Pieces',
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 18,
+              fontWeight: FontWeight.w500,
+            ),
+          ),
+          const SizedBox(height: 16),
+          Wrap(
+            spacing: 10,
+            runSpacing: 10,
+            children: PieceStyle.values.map(_buildPieceStyleOption).toList(),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildPieceStyleOption(PieceStyle style) {
+    final currentStyle = ThemeController().currentPieceStyle;
+    final isSelected = currentStyle == style;
+    final accent = _pieceStyleAccent(style);
+
     return GestureDetector(
       onTap: () {
-        // Theme selection will be implemented when integrated with theme controller
+        setState(() {
+          ThemeController().setPieceStyle(style);
+        });
+      },
+      child: Container(
+        width: 138,
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+        decoration: BoxDecoration(
+          color: Colors.black54,
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(
+            color: isSelected ? accent : Colors.white24,
+            width: isSelected ? 2 : 1,
+          ),
+          boxShadow: isSelected
+              ? [BoxShadow(color: accent.withOpacity(0.35), blurRadius: 10)]
+              : null,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              _pieceStyleLabel(style),
+              style: TextStyle(
+                color: isSelected ? accent : Colors.white,
+                fontWeight: FontWeight.w700,
+                fontSize: 14,
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              _pieceStyleTagline(style),
+              style: const TextStyle(
+                color: Colors.white60,
+                fontSize: 11,
+                height: 1.3,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  String _pieceStyleLabel(PieceStyle style) {
+    switch (style) {
+      case PieceStyle.standard:
+        return 'Classic';
+      case PieceStyle.wooden:
+        return 'Wooden';
+      case PieceStyle.modern:
+        return 'Modern';
+      case PieceStyle.glass:
+        return 'Glass';
+      case PieceStyle.royal:
+        return 'Royal';
+      case PieceStyle.neon:
+        return 'Neon';
+      case PieceStyle.icy:
+        return 'Frozen';
+    }
+  }
+
+  String _pieceStyleTagline(PieceStyle style) {
+    switch (style) {
+      case PieceStyle.standard:
+        return 'Traditional tournament look';
+      case PieceStyle.wooden:
+        return 'Warm carved wood finish';
+      case PieceStyle.modern:
+        return 'Minimal clean silhouette';
+      case PieceStyle.glass:
+        return 'Cold translucent crystal feel';
+      case PieceStyle.royal:
+        return 'Gold-heavy ceremonial set';
+      case PieceStyle.neon:
+        return 'Arcade glow edges';
+      case PieceStyle.icy:
+        return 'Frosted blue battle set';
+    }
+  }
+
+  Color _pieceStyleAccent(PieceStyle style) {
+    switch (style) {
+      case PieceStyle.standard:
+        return Colors.amber;
+      case PieceStyle.wooden:
+        return const Color(0xFFD9A066);
+      case PieceStyle.modern:
+        return Colors.blueGrey.shade200;
+      case PieceStyle.glass:
+        return Colors.cyanAccent;
+      case PieceStyle.royal:
+        return const Color(0xFFFFD700);
+      case PieceStyle.neon:
+        return Colors.cyanAccent;
+      case PieceStyle.icy:
+        return Colors.lightBlueAccent;
+    }
+  }
+
+  Widget _buildThemeOption(GameTheme theme) {
+    // Watch the controller for changes
+    final currentTheme = ThemeController().currentTheme;
+    final isSelected = currentTheme.name == theme.name;
+    
+    return GestureDetector(
+      onTap: () {
+        setState(() {
+          ThemeController().setTheme(theme);
+        });
       },
       child: Column(
         children: [
@@ -123,23 +278,43 @@ class _SettingsScreenState extends State<SettingsScreen> {
             width: 80,
             height: 80,
             decoration: BoxDecoration(
-              border: Border.all(color: Colors.amber, width: 2),
+              border: Border.all(
+                color: isSelected ? Colors.amber : Colors.white24, 
+                width: isSelected ? 3 : 1.5
+              ),
               borderRadius: BorderRadius.circular(8),
+              boxShadow: isSelected ? [
+                BoxShadow(
+                  color: theme.accent.withOpacity(0.5),
+                  blurRadius: 8,
+                  spreadRadius: 1,
+                )
+              ] : null,
             ),
             child: ClipRRect(
               borderRadius: BorderRadius.circular(6),
-              child: Row(
+              child: Stack(
                 children: [
-                  Expanded(child: Container(color: light)),
-                  Expanded(child: Container(color: dark)),
+                  // Board colors
+                  Row(
+                    children: [
+                      Expanded(child: Container(color: theme.boardLight)),
+                      Expanded(child: Container(color: theme.boardDark)),
+                    ],
+                  ),
+                  // Diagonal cut for variation or just simple
                 ],
               ),
             ),
           ),
           const SizedBox(height: 8),
           Text(
-            name,
-            style: const TextStyle(color: Colors.white70, fontSize: 12),
+            theme.name,
+            style: TextStyle(
+              color: isSelected ? theme.accent : Colors.white70, 
+              fontSize: 12,
+              fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
+            ),
           ),
         ],
       ),

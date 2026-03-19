@@ -1,0 +1,152 @@
+You are a senior game engineer. Build a complete, production-ready Android game.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DIRECTIVES — NON-NEGOTIABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Do NOT alter any rule defined below.
+- Do NOT inject classical chess logic.
+- Do NOT simplify any mechanic.
+- Do NOT stub, mock, or defer any system — every system must be fully implemented.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IDENTITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Name:         King's Rebellion — New Era of Chess Begins
+Platform:     Android
+Engine:       Flutter + Flame
+Orientation:  Portrait
+Architecture: Clean, modular, scalable
+Connectivity: Offline-first
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BOARD & PIECE RULES (LOCKED)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Board: Standard 8×8 grid. Two players. Turn-based.
+
+KING (custom — this is the defining mechanic):
+  - Moves as Queen (unlimited linear + diagonal) AND as Knight (L-shape) combined.
+  - Both movement types are available every turn.
+  - Can be captured like any other piece.
+
+ALL OTHER PIECES: Standard classical movement rules apply.
+
+PAWN PROMOTION: Always promotes to Queen. No exceptions.
+
+REMOVED MECHANICS (strictly absent — do not implement):
+  - Check
+  - Checkmate
+  - Castling
+  - Draw rules
+  - Repetition rule
+  - 50-move rule
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+200-MOVE DEGRADATION RULE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Track a counter: consecutive moves without any capture or material change.
+
+If that counter reaches 200:
+  - The active player's King permanently loses enhanced abilities.
+  - King is downgraded to standard 1-square King movement only.
+  - Knight movement ability is removed permanently.
+  - This degradation is irreversible for the remainder of the game.
+
+Both Kings track their own counter independently.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WIN CONDITIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+A game ends immediately when either of the following occurs for the opponent:
+
+  1. ANTI-STALEMATE — Opponent has zero legal moves.
+  2. MATERIAL ANNIHILATION — Opponent has zero pieces remaining (King included).
+
+Whichever triggers first ends the game. No hierarchical enforcement during play.
+
+CAREER MODE ONLY — Hierarchy applies exclusively to scoring, not rule enforcement:
+  - Anti-stalemate victory → highest medal/point multiplier
+  - Material annihilation → secondary medal/point multiplier
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+GAME MODES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. CAREER MODE
+   - 10 progressive AI difficulty levels. Final level must be extremely hard.
+   - Full medal system, points system, reward system.
+   - Persistent save: wins, losses, medals, points, career progression.
+
+2. VS AI MODE
+   - Difficulty options: Easy, Medium, Hard.
+   - Save and resume supported.
+
+3. LOCAL MODE
+   - Two players on the same device. No AI. No progression tracking.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+AI SYSTEM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Algorithm: Minimax with Alpha-Beta pruning.
+- Search depth scales with difficulty level.
+- AI evaluation must account for:
+    a) Mobility denial (anti-stalemate risk detection)
+    b) King power phase (pre vs. post 200-move degradation)
+    c) Material value
+    d) Positional influence
+- Run AI in a Dart Isolate — zero UI blocking.
+- Target response time: under 2 seconds on a mid-tier Android device.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SAVE SYSTEM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Persist the following for Career and VS AI modes:
+  - Full board state
+  - Current turn
+  - Move counter (degradation tracker)
+  - Material state for both players
+  - King power status (enhanced or degraded) per player
+  - All career progression data (medals, points, level, win/loss record)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+UI / UX
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Modern, premium visual design.
+- Smooth animations for moves, captures, and transitions.
+- Legal move highlights shown on piece selection.
+- Selected piece visual feedback.
+- High-quality win and lose screens.
+- Responsive portrait layout.
+- Target: 60 FPS.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ASSET INTEGRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Video:
+  - splash.mp4 — plays on launch, unskippable.
+  - intro.mp4 — plays after splash, skippable.
+
+Audio:
+  - menu.mp3 — loops during all menu screens.
+  - during_gameplay.mp3 — loops during active gameplay.
+  - Transitions between tracks must be seamless (no audio gap or cut).
+
+SFX (implement all four):
+  - move.sfx
+  - capture.sfx
+  - win.sfx
+  - lose.sfx
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MONETIZATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- Integrate ads (banner + interstitial).
+- Integrate IAP.
+- Implement a "Remove Ads" one-time purchase via IAP.
+- After purchase: remove all ads permanently with no trace in the UI.
+- Ads must never appear during active gameplay sessions.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DELIVERABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Produce the complete Flutter project. Every system listed above must be fully
+implemented — no placeholders, no TODOs, no stubs. The project must be
+buildable and runnable on Android out of the box.

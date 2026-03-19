@@ -1,0 +1,28 @@
+PROBLEM 1 — RESUME: BOARD_INIT_STANDARD FIRES BEFORE SAVE IS APPLIED
+The logs show this exact sequence on resume:
+SAVE LOADED
+[_checkLoadGame] Starting atomic state restoration process...
+BOARD_INIT_STANDARD (onLoad)          ← WRONG: standard board renders first
+BOARD POSITIONS: [standard positions]
+PLAYING ASSET: audio/during_gameplaymusic.mp3
+SAVE LOADED                           ← LOADED TWICE
+BOARD_INIT_FROM_SAVE
+LOADED POSITIONS: [saved positions]   ← too late, board already rendered standard
+The problem: onLoad() runs initStandardGame() and renders pieces BEFORE _checkLoadGame() finishes. The save is loaded and positions are correct in memory but the board already displayed the standard layout.
+Fix: In BoardFlameGame.onLoad(), do NOT call initStandardGame() or render any pieces. Instead, after onLoad() completes, _checkLoadGame() must call either initStandardGame() OR loadFromSave() — and BOTH must call _refreshPieces() at the end to render. The board must render zero pieces until one of these two paths explicitly renders.
+The guard must be: check saved state FIRST, then decide which init path to render. One render call. Not two.
+
+PROBLEM 2 — MOVE SFX: WRONG FILENAME
+The logs show:
+Error playing move sfx: Unable to load asset: "assets/audio/move.mp3".
+The asset does not exist or has empty data.
+The code is calling assets/audio/move.mp3 which does not exist. Also seen: Unable to load asset: "assets/audio/illegal.mp3".
+Fix: Find the actual filenames of the move and illegal SFX files in assets/audio/. Do not assume filenames. Run this and report the result before changing anything:
+dir flutter_app\assets\audio
+Then update every hardcoded SFX asset path in the codebase to match the actual filenames found.
+
+PROBLEM 3 — GAME_MUSIC_STOPPED FIRES TWICE
+The logs show:
+GAME_MUSIC_STOPPED
+GAME_MUSIC_STOPPED
+This means stopGameplayMusic() is being called from two places on game exit. Find both call sites and remove the duplicate. Only one call should fire on exit.

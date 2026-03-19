@@ -2,6 +2,8 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter_app/services/audio_manager.dart';
+import 'package:flutter_app/services/theme_controller.dart';
+import 'package:flutter_app/components/board_visuals.dart';
 
 class PauseMenu extends StatefulWidget {
   final VoidCallback onResume;
@@ -71,6 +73,8 @@ class _PauseMenuState extends State<PauseMenu> {
                   });
                 }),
                 const SizedBox(height: 24),
+                _buildThemeSection(),
+                const SizedBox(height: 24),
                 _buildButton(context, 'RESIGN', widget.onQuit, isDestructive: true),
               ],
             ),
@@ -119,6 +123,87 @@ class _PauseMenuState extends State<PauseMenu> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildThemeSection() {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Text(
+          'GAME THEME',
+          style: TextStyle(
+            color: Colors.amber,
+            fontSize: 12,
+            fontWeight: FontWeight.bold,
+            letterSpacing: 1.5,
+          ),
+        ),
+        const SizedBox(height: 12),
+        SizedBox(
+          height: 90,
+          child: ListView(
+            scrollDirection: Axis.horizontal,
+            children: [
+              _buildThemePreview(GameTheme.standard),
+              const SizedBox(width: 12),
+              _buildThemePreview(GameTheme.royal),
+              const SizedBox(width: 12),
+              _buildThemePreview(GameTheme.neon),
+              const SizedBox(width: 12),
+              _buildThemePreview(GameTheme.icy),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _buildThemePreview(GameTheme theme) {
+    final isSelected = ThemeController().currentTheme.name == theme.name;
+    
+    return GestureDetector(
+      onTap: () {
+        setState(() {
+          ThemeController().setTheme(theme);
+        });
+      },
+      child: Column(
+        children: [
+          Container(
+            width: 60,
+            height: 60,
+            decoration: BoxDecoration(
+              border: Border.all(
+                color: isSelected ? Colors.amber : Colors.white24,
+                width: isSelected ? 2.5 : 1,
+              ),
+              borderRadius: BorderRadius.circular(8),
+              boxShadow: isSelected ? [
+                BoxShadow(color: theme.accent.withOpacity(0.5), blurRadius: 5)
+              ] : null,
+            ),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(6),
+              child: Row(
+                children: [
+                  Expanded(child: Container(color: theme.boardLight)),
+                  Expanded(child: Container(color: theme.boardDark)),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            theme.name,
+            style: TextStyle(
+              color: isSelected ? theme.accent : Colors.white60,
+              fontSize: 10,
+              fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
+            ),
+          ),
+        ],
       ),
     );
   }
